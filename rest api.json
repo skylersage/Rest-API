@@ -1,0 +1,4360 @@
+[
+  {
+    "name": {
+      "common": "United States"
+    },
+    "capital": [
+      "Washington, D.C."
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/us.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "USA"
+  },
+  {
+    "name": {
+      "common": "France"
+    },
+    "capital": [
+      "Paris"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/fr.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "FRA"
+  },
+  {
+    "name": {
+      "common": "Japan"
+    },
+    "capital": [
+      "Tokyo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/jp.png"
+    },
+    "currencies": {
+      "JPY": {
+        "name": "Japanese yen",
+        "symbol": "¥"
+      }
+    },
+    "cca3": "JPN"
+  },
+  {
+    "name": {
+      "common": "Brazil"
+    },
+    "capital": [
+      "Brasília"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/br.png"
+    },
+    "currencies": {
+      "BRL": {
+        "name": "Brazilian real",
+        "symbol": "R$"
+      }
+    },
+    "cca3": "BRA"
+  },
+  {
+    "name": {
+      "common": "Egypt"
+    },
+    "capital": [
+      "Cairo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/eg.png"
+    },
+    "currencies": {
+      "EGP": {
+        "name": "Egyptian pound",
+        "symbol": "E£"
+      }
+    },
+    "cca3": "EGY"
+  },
+  {
+    "name": {
+      "common": "Australia"
+    },
+    "capital": [
+      "Canberra"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/au.png"
+    },
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "AUS"
+  },
+  {
+    "name": {
+      "common": "Canada"
+    },
+    "capital": [
+      "Ottawa"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ca.png"
+    },
+    "currencies": {
+      "CAD": {
+        "name": "Canadian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "CAN"
+  },
+  {
+    "name": {
+      "common": "Germany"
+    },
+    "capital": [
+      "Berlin"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/de.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "DEU"
+  },
+  {
+    "name": {
+      "common": "India"
+    },
+    "capital": [
+      "New Delhi"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/in.png"
+    },
+    "currencies": {
+      "INR": {
+        "name": "Indian rupee",
+        "symbol": "₹"
+      }
+    },
+    "cca3": "IND"
+  },
+  {
+    "name": {
+      "common": "South Africa"
+    },
+    "capital": [
+      "Pretoria",
+      "Bloemfontein",
+      "Cape Town"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/za.png"
+    },
+    "currencies": {
+      "ZAR": {
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    },
+    "cca3": "ZAF"
+  },
+  {
+    "name": {
+      "common": "Afghanistan"
+    },
+    "capital": [
+      "Kabul"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/af.png"
+    },
+    "currencies": {
+      "AFN": {
+        "name": "Afghan afghani",
+        "symbol": "؋"
+      }
+    },
+    "cca3": "AFG"
+  },
+  {
+    "name": {
+      "common": "Albania"
+    },
+    "capital": [
+      "Tirana"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/al.png"
+    },
+    "currencies": {
+      "ALL": {
+        "name": "Albanian lek",
+        "symbol": "L"
+      }
+    },
+    "cca3": "ALB"
+  },
+  {
+    "name": {
+      "common": "Algeria"
+    },
+    "capital": [
+      "Algiers"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/dz.png"
+    },
+    "currencies": {
+      "DZD": {
+        "name": "Algerian dinar",
+        "symbol": "د.ج"
+      }
+    },
+    "cca3": "DZA"
+  },
+  {
+    "name": {
+      "common": "Andorra"
+    },
+    "capital": [
+      "Andorra la Vella"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ad.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "AND"
+  },
+  {
+    "name": {
+      "common": "Angola"
+    },
+    "capital": [
+      "Luanda"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ao.png"
+    },
+    "currencies": {
+      "AOA": {
+        "name": "Angolan kwanza",
+        "symbol": "Kz"
+      }
+    },
+    "cca3": "AGO"
+  },
+  {
+    "name": {
+      "common": "Antigua and Barbuda"
+    },
+    "capital": [
+      "Saint John's"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ag.png"
+    },
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "ATG"
+  },
+  {
+    "name": {
+      "common": "Argentina"
+    },
+    "capital": [
+      "Buenos Aires"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ar.png"
+    },
+    "currencies": {
+      "ARS": {
+        "name": "Argentine peso",
+        "symbol": "$"
+      }
+    },
+    "cca3": "ARG"
+  },
+  {
+    "name": {
+      "common": "Armenia"
+    },
+    "capital": [
+      "Yerevan"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/am.png"
+    },
+    "currencies": {
+      "AMD": {
+        "name": "Armenian dram",
+        "symbol": "֏"
+      }
+    },
+    "cca3": "ARM"
+  },
+  {
+    "name": {
+      "common": "Austria"
+    },
+    "capital": [
+      "Vienna"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/at.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "AUT"
+  },
+  {
+    "name": {
+      "common": "Azerbaijan"
+    },
+    "capital": [
+      "Baku"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/az.png"
+    },
+    "currencies": {
+      "AZN": {
+        "name": "Azerbaijani manat",
+        "symbol": "₼"
+      }
+    },
+    "cca3": "AZE"
+  },
+  {
+    "name": {
+      "common": "Bahamas"
+    },
+    "capital": [
+      "Nassau"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bs.png"
+    },
+    "currencies": {
+      "BSD": {
+        "name": "Bahamian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "BHS"
+  },
+  {
+    "name": {
+      "common": "Bahrain"
+    },
+    "capital": [
+      "Manama"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bh.png"
+    },
+    "currencies": {
+      "BHD": {
+        "name": "Bahraini dinar",
+        "symbol": ".د.ب"
+      }
+    },
+    "cca3": "BHR"
+  },
+  {
+    "name": {
+      "common": "Bangladesh"
+    },
+    "capital": [
+      "Dhaka"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bd.png"
+    },
+    "currencies": {
+      "BDT": {
+        "name": "Bangladeshi taka",
+        "symbol": "৳"
+      }
+    },
+    "cca3": "BGD"
+  },
+  {
+    "name": {
+      "common": "Barbados"
+    },
+    "capital": [
+      "Bridgetown"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bb.png"
+    },
+    "currencies": {
+      "BBD": {
+        "name": "Barbadian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "BRB"
+  },
+  {
+    "name": {
+      "common": "Belarus"
+    },
+    "capital": [
+      "Minsk"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/by.png"
+    },
+    "currencies": {
+      "BYN": {
+        "name": "Belarusian ruble",
+        "symbol": "Br"
+      }
+    },
+    "cca3": "BLR"
+  },
+  {
+    "name": {
+      "common": "Belgium"
+    },
+    "capital": [
+      "Brussels"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/be.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "BEL"
+  },
+  {
+    "name": {
+      "common": "Belize"
+    },
+    "capital": [
+      "Belmopan"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bz.png"
+    },
+    "currencies": {
+      "BZD": {
+        "name": "Belize dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "BLZ"
+  },
+  {
+    "name": {
+      "common": "Benin"
+    },
+    "capital": [
+      "Porto-Novo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bj.png"
+    },
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "BEN"
+  },
+  {
+    "name": {
+      "common": "Bhutan"
+    },
+    "capital": [
+      "Thimphu"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bt.png"
+    },
+    "currencies": {
+      "BTN": {
+        "name": "Bhutanese ngultrum",
+        "symbol": "Nu."
+      }
+    },
+    "cca3": "BTN"
+  },
+  {
+    "name": {
+      "common": "Bolivia"
+    },
+    "capital": [
+      "Sucre"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bo.png"
+    },
+    "currencies": {
+      "BOB": {
+        "name": "Bolivian boliviano",
+        "symbol": "Bs."
+      }
+    },
+    "cca3": "BOL"
+  },
+  {
+    "name": {
+      "common": "Bosnia and Herzegovina"
+    },
+    "capital": [
+      "Sarajevo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ba.png"
+    },
+    "currencies": {
+      "BAM": {
+        "name": "Bosnia and Herzegovina convertible mark",
+        "symbol": "KM"
+      }
+    },
+    "cca3": "BIH"
+  },
+  {
+    "name": {
+      "common": "Botswana"
+    },
+    "capital": [
+      "Gaborone"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bw.png"
+    },
+    "currencies": {
+      "BWP": {
+        "name": "Botswana pula",
+        "symbol": "P"
+      }
+    },
+    "cca3": "BWA"
+  },
+  {
+    "name": {
+      "common": "Brunei"
+    },
+    "capital": [
+      "Bandar Seri Begawan"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bn.png"
+    },
+    "currencies": {
+      "BND": {
+        "name": "Brunei dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "BRN"
+  },
+  {
+    "name": {
+      "common": "Bulgaria"
+    },
+    "capital": [
+      "Sofia"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bg.png"
+    },
+    "currencies": {
+      "BGN": {
+        "name": "Bulgarian lev",
+        "symbol": "лв"
+      }
+    },
+    "cca3": "BGR"
+  },
+  {
+    "name": {
+      "common": "Burkina Faso"
+    },
+    "capital": [
+      "Ouagadougou"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bf.png"
+    },
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "BFA"
+  },
+  {
+    "name": {
+      "common": "Burundi"
+    },
+    "capital": [
+      "Gitega"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bi.png"
+    },
+    "currencies": {
+      "BIF": {
+        "name": "Burundian franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "BDI"
+  },
+  {
+    "name": {
+      "common": "Cabo Verde"
+    },
+    "capital": [
+      "Praia"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cv.png"
+    },
+    "currencies": {
+      "CVE": {
+        "name": "Cape Verdean escudo",
+        "symbol": "Esc"
+      }
+    },
+    "cca3": "CPV"
+  },
+  {
+    "name": {
+      "common": "Cambodia"
+    },
+    "capital": [
+      "Phnom Penh"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/kh.png"
+    },
+    "currencies": {
+      "KHR": {
+        "name": "Cambodian riel",
+        "symbol": "៛"
+      }
+    },
+    "cca3": "KHM"
+  },
+  {
+    "name": {
+      "common": "Cameroon"
+    },
+    "capital": [
+      "Yaoundé"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cm.png"
+    },
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "CMR"
+  },
+  {
+    "name": {
+      "common": "Central African Republic"
+    },
+    "capital": [
+      "Bangui"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cf.png"
+    },
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "CAF"
+  },
+  {
+    "name": {
+      "common": "Chad"
+    },
+    "capital": [
+      "N'Djamena"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/td.png"
+    },
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "TCD"
+  },
+  {
+    "name": {
+      "common": "Chile"
+    },
+    "capital": [
+      "Santiago"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cl.png"
+    },
+    "currencies": {
+      "CLP": {
+        "name": "Chilean peso",
+        "symbol": "$"
+      }
+    },
+    "cca3": "CHL"
+  },
+  {
+    "name": {
+      "common": "China"
+    },
+    "capital": [
+      "Beijing"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cn.png"
+    },
+    "currencies": {
+      "CNY": {
+        "name": "Chinese yuan",
+        "symbol": "¥"
+      }
+    },
+    "cca3": "CHN"
+  },
+  {
+    "name": {
+      "common": "Colombia"
+    },
+    "capital": [
+      "Bogotá"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/co.png"
+    },
+    "currencies": {
+      "COP": {
+        "name": "Colombian peso",
+        "symbol": "$"
+      }
+    },
+    "cca3": "COL"
+  },
+  {
+    "name": {
+      "common": "Comoros"
+    },
+    "capital": [
+      "Moroni"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/km.png"
+    },
+    "currencies": {
+      "KMF": {
+        "name": "Comorian franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "COM"
+  },
+  {
+    "name": {
+      "common": "Congo"
+    },
+    "capital": [
+      "Brazzaville"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cg.png"
+    },
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "COG"
+  },
+  {
+    "name": {
+      "common": "Costa Rica"
+    },
+    "capital": [
+      "San José"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cr.png"
+    },
+    "currencies": {
+      "CRC": {
+        "name": "Costa Rican colón",
+        "symbol": "₡"
+      }
+    },
+    "cca3": "CRI"
+  },
+  {
+    "name": {
+      "common": "Croatia"
+    },
+    "capital": [
+      "Zagreb"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/hr.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "HRV"
+  },
+  {
+    "name": {
+      "common": "Cuba"
+    },
+    "capital": [
+      "Havana"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cu.png"
+    },
+    "currencies": {
+      "CUP": {
+        "name": "Cuban peso",
+        "symbol": "$"
+      }
+    },
+    "cca3": "CUB"
+  },
+  {
+    "name": {
+      "common": "Cyprus"
+    },
+    "capital": [
+      "Nicosia"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cy.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "CYP"
+  },
+  {
+    "name": {
+      "common": "Czech Republic"
+    },
+    "capital": [
+      "Prague"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cz.png"
+    },
+    "currencies": {
+      "CZK": {
+        "name": "Czech koruna",
+        "symbol": "Kč"
+      }
+    },
+    "cca3": "CZE"
+  },
+  {
+    "name": {
+      "common": "Denmark"
+    },
+    "capital": [
+      "Copenhagen"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/dk.png"
+    },
+    "currencies": {
+      "DKK": {
+        "name": "Danish krone",
+        "symbol": "kr"
+      }
+    },
+    "cca3": "DNK"
+  },
+  {
+    "name": {
+      "common": "Djibouti"
+    },
+    "capital": [
+      "Djibouti"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/dj.png"
+    },
+    "currencies": {
+      "DJF": {
+        "name": "Djiboutian franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "DJI"
+  },
+  {
+    "name": {
+      "common": "Dominica"
+    },
+    "capital": [
+      "Roseau"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/dm.png"
+    },
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "DMA"
+  },
+  {
+    "name": {
+      "common": "Dominican Republic"
+    },
+    "capital": [
+      "Santo Domingo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/do.png"
+    },
+    "currencies": {
+      "DOP": {
+        "name": "Dominican peso",
+        "symbol": "$"
+      }
+    },
+    "cca3": "DOM"
+  },
+  {
+    "name": {
+      "common": "East Timor"
+    },
+    "capital": [
+      "Dili"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tl.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "TLS"
+  },
+  {
+    "name": {
+      "common": "Ecuador"
+    },
+    "capital": [
+      "Quito"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ec.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "ECU"
+  },
+  {
+    "name": {
+      "common": "El Salvador"
+    },
+    "capital": [
+      "San Salvador"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sv.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "SLV"
+  },
+  {
+    "name": {
+      "common": "Equatorial Guinea"
+    },
+    "capital": [
+      "Malabo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gq.png"
+    },
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "GNQ"
+  },
+  {
+    "name": {
+      "common": "Eritrea"
+    },
+    "capital": [
+      "Asmara"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/er.png"
+    },
+    "currencies": {
+      "ERN": {
+        "name": "Eritrean nakfa",
+        "symbol": "Nfk"
+      }
+    },
+    "cca3": "ERI"
+  },
+  {
+    "name": {
+      "common": "Estonia"
+    },
+    "capital": [
+      "Tallinn"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ee.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "EST"
+  },
+  {
+    "name": {
+      "common": "Eswatini"
+    },
+    "capital": [
+      "Mbabane"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sz.png"
+    },
+    "currencies": {
+      "SZL": {
+        "name": "Swazi lilangeni",
+        "symbol": "L"
+      }
+    },
+    "cca3": "SWZ"
+  },
+  {
+    "name": {
+      "common": "Ethiopia"
+    },
+    "capital": [
+      "Addis Ababa"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/et.png"
+    },
+    "currencies": {
+      "ETB": {
+        "name": "Ethiopian birr",
+        "symbol": "Br"
+      }
+    },
+    "cca3": "ETH"
+  },
+  {
+    "name": {
+      "common": "Fiji"
+    },
+    "capital": [
+      "Suva"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/fj.png"
+    },
+    "currencies": {
+      "FJD": {
+        "name": "Fijian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "FJI"
+  },
+  {
+    "name": {
+      "common": "Finland"
+    },
+    "capital": [
+      "Helsinki"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/fi.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "FIN"
+  },
+  {
+    "name": {
+      "common": "Gabon"
+    },
+    "capital": [
+      "Libreville"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ga.png"
+    },
+    "currencies": {
+      "XAF": {
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "GAB"
+  },
+  {
+    "name": {
+      "common": "Gambia"
+    },
+    "capital": [
+      "Banjul"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gm.png"
+    },
+    "currencies": {
+      "GMD": {
+        "name": "Gambian dalasi",
+        "symbol": "D"
+      }
+    },
+    "cca3": "GMB"
+  },
+  {
+    "name": {
+      "common": "Georgia"
+    },
+    "capital": [
+      "Tbilisi"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ge.png"
+    },
+    "currencies": {
+      "GEL": {
+        "name": "Georgian lari",
+        "symbol": "₾"
+      }
+    },
+    "cca3": "GEO"
+  },
+  {
+    "name": {
+      "common": "Ghana"
+    },
+    "capital": [
+      "Accra"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gh.png"
+    },
+    "currencies": {
+      "GHS": {
+        "name": "Ghanaian cedi",
+        "symbol": "₵"
+      }
+    },
+    "cca3": "GHA"
+  },
+  {
+    "name": {
+      "common": "Greece"
+    },
+    "capital": [
+      "Athens"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gr.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "GRC"
+  },
+  {
+    "name": {
+      "common": "Grenada"
+    },
+    "capital": [
+      "St. George's"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gd.png"
+    },
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "GRD"
+  },
+  {
+    "name": {
+      "common": "Guatemala"
+    },
+    "capital": [
+      "Guatemala City"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gt.png"
+    },
+    "currencies": {
+      "GTQ": {
+        "name": "Guatemalan quetzal",
+        "symbol": "Q"
+      }
+    },
+    "cca3": "GTM"
+  },
+  {
+    "name": {
+      "common": "Guinea"
+    },
+    "capital": [
+      "Conakry"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gn.png"
+    },
+    "currencies": {
+      "GNF": {
+        "name": "Guinean franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "GIN"
+  },
+  {
+    "name": {
+      "common": "Guinea-Bissau"
+    },
+    "capital": [
+      "Bissau"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gw.png"
+    },
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "GNB"
+  },
+  {
+    "name": {
+      "common": "Guyana"
+    },
+    "capital": [
+      "Georgetown"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gy.png"
+    },
+    "currencies": {
+      "GYD": {
+        "name": "Guyanese dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "GUY"
+  },
+  {
+    "name": {
+      "common": "Haiti"
+    },
+    "capital": [
+      "Port-au-Prince"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ht.png"
+    },
+    "currencies": {
+      "HTG": {
+        "name": "Haitian gourde",
+        "symbol": "G"
+      }
+    },
+    "cca3": "HTI"
+  },
+  {
+    "name": {
+      "common": "Honduras"
+    },
+    "capital": [
+      "Tegucigalpa"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/hn.png"
+    },
+    "currencies": {
+      "HNL": {
+        "name": "Honduran lempira",
+        "symbol": "L"
+      }
+    },
+    "cca3": "HND"
+  },
+  {
+    "name": {
+      "common": "Hungary"
+    },
+    "capital": [
+      "Budapest"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/hu.png"
+    },
+    "currencies": {
+      "HUF": {
+        "name": "Hungarian forint",
+        "symbol": "Ft"
+      }
+    },
+    "cca3": "HUN"
+  },
+  {
+    "name": {
+      "common": "Iceland"
+    },
+    "capital": [
+      "Reykjavik"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/is.png"
+    },
+    "currencies": {
+      "ISK": {
+        "name": "Icelandic króna",
+        "symbol": "kr"
+      }
+    },
+    "cca3": "ISL"
+  },
+  {
+    "name": {
+      "common": "Indonesia"
+    },
+    "capital": [
+      "Jakarta"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/id.png"
+    },
+    "currencies": {
+      "IDR": {
+        "name": "Indonesian rupiah",
+        "symbol": "Rp"
+      }
+    },
+    "cca3": "IDN"
+  },
+  {
+    "name": {
+      "common": "Iran"
+    },
+    "capital": [
+      "Tehran"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ir.png"
+    },
+    "currencies": {
+      "IRR": {
+        "name": "Iranian rial",
+        "symbol": "﷼"
+      }
+    },
+    "cca3": "IRN"
+  },
+  {
+    "name": {
+      "common": "Iraq"
+    },
+    "capital": [
+      "Baghdad"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/iq.png"
+    },
+    "currencies": {
+      "IQD": {
+        "name": "Iraqi dinar",
+        "symbol": "ع.د"
+      }
+    },
+    "cca3": "IRQ"
+  },
+  {
+    "name": {
+      "common": "Ireland"
+    },
+    "capital": [
+      "Dublin"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ie.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "IRL"
+  },
+  {
+    "name": {
+      "common": "Israel"
+    },
+    "capital": [
+      "Jerusalem"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/il.png"
+    },
+    "currencies": {
+      "ILS": {
+        "name": "Israeli new shekel",
+        "symbol": "₪"
+      }
+    },
+    "cca3": "ISR"
+  },
+  {
+    "name": {
+      "common": "Italy"
+    },
+    "capital": [
+      "Rome"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/it.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "ITA"
+  },
+  {
+    "name": {
+      "common": "Ivory Coast"
+    },
+    "capital": [
+      "Yamoussoukro"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ci.png"
+    },
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "CIV"
+  },
+  {
+    "name": {
+      "common": "Jamaica"
+    },
+    "capital": [
+      "Kingston"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/jm.png"
+    },
+    "currencies": {
+      "JMD": {
+        "name": "Jamaican dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "JAM"
+  },
+  {
+    "name": {
+      "common": "Jordan"
+    },
+    "capital": [
+      "Amman"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/jo.png"
+    },
+    "currencies": {
+      "JOD": {
+        "name": "Jordanian dinar",
+        "symbol": "د.ا"
+      }
+    },
+    "cca3": "JOR"
+  },
+  {
+    "name": {
+      "common": "Kazakhstan"
+    },
+    "capital": [
+      "Nur-Sultan"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/kz.png"
+    },
+    "currencies": {
+      "KZT": {
+        "name": "Kazakhstani tenge",
+        "symbol": "₸"
+      }
+    },
+    "cca3": "KAZ"
+  },
+  {
+    "name": {
+      "common": "Kenya"
+    },
+    "capital": [
+      "Nairobi"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ke.png"
+    },
+    "currencies": {
+      "KES": {
+        "name": "Kenyan shilling",
+        "symbol": "Sh"
+      }
+    },
+    "cca3": "KEN"
+  },
+  {
+    "name": {
+      "common": "Kiribati"
+    },
+    "capital": [
+      "South Tarawa"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ki.png"
+    },
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "KIR"
+  },
+  {
+    "name": {
+      "common": "Kuwait"
+    },
+    "capital": [
+      "Kuwait City"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/kw.png"
+    },
+    "currencies": {
+      "KWD": {
+        "name": "Kuwaiti dinar",
+        "symbol": "د.ك"
+      }
+    },
+    "cca3": "KWT"
+  },
+  {
+    "name": {
+      "common": "Kyrgyzstan"
+    },
+    "capital": [
+      "Bishkek"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/kg.png"
+    },
+    "currencies": {
+      "KGS": {
+        "name": "Kyrgyzstani som",
+        "symbol": "с"
+      }
+    },
+    "cca3": "KGZ"
+  },
+  {
+    "name": {
+      "common": "Laos"
+    },
+    "capital": [
+      "Vientiane"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/la.png"
+    },
+    "currencies": {
+      "LAK": {
+        "name": "Lao kip",
+        "symbol": "₭"
+      }
+    },
+    "cca3": "LAO"
+  },
+  {
+    "name": {
+      "common": "Latvia"
+    },
+    "capital": [
+      "Riga"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/lv.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "LVA"
+  },
+  {
+    "name": {
+      "common": "Lebanon"
+    },
+    "capital": [
+      "Beirut"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/lb.png"
+    },
+    "currencies": {
+      "LBP": {
+        "name": "Lebanese pound",
+        "symbol": "ل.ل"
+      }
+    },
+    "cca3": "LBN"
+  },
+  {
+    "name": {
+      "common": "Lesotho"
+    },
+    "capital": [
+      "Maseru"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ls.png"
+    },
+    "currencies": {
+      "LSL": {
+        "name": "Lesotho loti",
+        "symbol": "L"
+      }
+    },
+    "cca3": "LSO"
+  },
+  {
+    "name": {
+      "common": "Liberia"
+    },
+    "capital": [
+      "Monrovia"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/lr.png"
+    },
+    "currencies": {
+      "LRD": {
+        "name": "Liberian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "LBR"
+  },
+  {
+    "name": {
+      "common": "Libya"
+    },
+    "capital": [
+      "Tripoli"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ly.png"
+    },
+    "currencies": {
+      "LYD": {
+        "name": "Libyan dinar",
+        "symbol": "ل.د"
+      }
+    },
+    "cca3": "LBY"
+  },
+  {
+    "name": {
+      "common": "Liechtenstein"
+    },
+    "capital": [
+      "Vaduz"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/li.png"
+    },
+    "currencies": {
+      "CHF": {
+        "name": "Swiss franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "LIE"
+  },
+  {
+    "name": {
+      "common": "Lithuania"
+    },
+    "capital": [
+      "Vilnius"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/lt.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "LTU"
+  },
+  {
+    "name": {
+      "common": "Luxembourg"
+    },
+    "capital": [
+      "Luxembourg"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/lu.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "LUX"
+  },
+  {
+    "name": {
+      "common": "Madagascar"
+    },
+    "capital": [
+      "Antananarivo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mg.png"
+    },
+    "currencies": {
+      "MGA": {
+        "name": "Malagasy ariary",
+        "symbol": "Ar"
+      }
+    },
+    "cca3": "MDG"
+  },
+  {
+    "name": {
+      "common": "Malawi"
+    },
+    "capital": [
+      "Lilongwe"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mw.png"
+    },
+    "currencies": {
+      "MWK": {
+        "name": "Malawian kwacha",
+        "symbol": "MK"
+      }
+    },
+    "cca3": "MWI"
+  },
+  {
+    "name": {
+      "common": "Malaysia"
+    },
+    "capital": [
+      "Kuala Lumpur"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/my.png"
+    },
+    "currencies": {
+      "MYR": {
+        "name": "Malaysian ringgit",
+        "symbol": "RM"
+      }
+    },
+    "cca3": "MYS"
+  },
+  {
+    "name": {
+      "common": "Maldives"
+    },
+    "capital": [
+      "Malé"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mv.png"
+    },
+    "currencies": {
+      "MVR": {
+        "name": "Maldivian rufiyaa",
+        "symbol": ".ރ"
+      }
+    },
+    "cca3": "MDV"
+  },
+  {
+    "name": {
+      "common": "Mali"
+    },
+    "capital": [
+      "Bamako"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ml.png"
+    },
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "MLI"
+  },
+  {
+    "name": {
+      "common": "Malta"
+    },
+    "capital": [
+      "Valletta"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mt.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "MLT"
+  },
+  {
+    "name": {
+      "common": "Marshall Islands"
+    },
+    "capital": [
+      "Majuro"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mh.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "MHL"
+  },
+  {
+    "name": {
+      "common": "Mauritania"
+    },
+    "capital": [
+      "Nouakchott"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mr.png"
+    },
+    "currencies": {
+      "MRU": {
+        "name": "Mauritanian ouguiya",
+        "symbol": "UM"
+      }
+    },
+    "cca3": "MRT"
+  },
+  {
+    "name": {
+      "common": "Mauritius"
+    },
+    "capital": [
+      "Port Louis"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mu.png"
+    },
+    "currencies": {
+      "MUR": {
+        "name": "Mauritian rupee",
+        "symbol": "₨"
+      }
+    },
+    "cca3": "MUS"
+  },
+  {
+    "name": {
+      "common": "Mexico"
+    },
+    "capital": [
+      "Mexico City"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mx.png"
+    },
+    "currencies": {
+      "MXN": {
+        "name": "Mexican peso",
+        "symbol": "$"
+      }
+    },
+    "cca3": "MEX"
+  },
+  {
+    "name": {
+      "common": "Micronesia"
+    },
+    "capital": [
+      "Palikir"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/fm.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "FSM"
+  },
+  {
+    "name": {
+      "common": "Moldova"
+    },
+    "capital": [
+      "Chișinău"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/md.png"
+    },
+    "currencies": {
+      "MDL": {
+        "name": "Moldovan leu",
+        "symbol": "L"
+      }
+    },
+    "cca3": "MDA"
+  },
+  {
+    "name": {
+      "common": "Monaco"
+    },
+    "capital": [
+      "Monaco"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mc.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "MCO"
+  },
+  {
+    "name": {
+      "common": "Mongolia"
+    },
+    "capital": [
+      "Ulaanbaatar"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mn.png"
+    },
+    "currencies": {
+      "MNT": {
+        "name": "Mongolian tögrög",
+        "symbol": "₮"
+      }
+    },
+    "cca3": "MNG"
+  },
+  {
+    "name": {
+      "common": "Montenegro"
+    },
+    "capital": [
+      "Podgorica"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/me.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "MNE"
+  },
+  {
+    "name": {
+      "common": "Morocco"
+    },
+    "capital": [
+      "Rabat"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ma.png"
+    },
+    "currencies": {
+      "MAD": {
+        "name": "Moroccan dirham",
+        "symbol": "د.م."
+      }
+    },
+    "cca3": "MAR"
+  },
+  {
+    "name": {
+      "common": "Mozambique"
+    },
+    "capital": [
+      "Maputo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mz.png"
+    },
+    "currencies": {
+      "MZN": {
+        "name": "Mozambican metical",
+        "symbol": "MT"
+      }
+    },
+    "cca3": "MOZ"
+  },
+  {
+    "name": {
+      "common": "Myanmar"
+    },
+    "capital": [
+      "Naypyidaw"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mm.png"
+    },
+    "currencies": {
+      "MMK": {
+        "name": "Burmese kyat",
+        "symbol": "Ks"
+      }
+    },
+    "cca3": "MMR"
+  },
+  {
+    "name": {
+      "common": "Namibia"
+    },
+    "capital": [
+      "Windhoek"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/na.png"
+    },
+    "currencies": {
+      "NAD": {
+        "name": "Namibian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "NAM"
+  },
+  {
+    "name": {
+      "common": "Nauru"
+    },
+    "capital": [
+      "Yaren"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/nr.png"
+    },
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "NRU"
+  },
+  {
+    "name": {
+      "common": "Nepal"
+    },
+    "capital": [
+      "Kathmandu"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/np.png"
+    },
+    "currencies": {
+      "NPR": {
+        "name": "Nepalese rupee",
+        "symbol": "₨"
+      }
+    },
+    "cca3": "NPL"
+  },
+  {
+    "name": {
+      "common": "Netherlands"
+    },
+    "capital": [
+      "Amsterdam"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/nl.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "NLD"
+  },
+  {
+    "name": {
+      "common": "New Zealand"
+    },
+    "capital": [
+      "Wellington"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/nz.png"
+    },
+    "currencies": {
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "NZL"
+  },
+  {
+    "name": {
+      "common": "Nicaragua"
+    },
+    "capital": [
+      "Managua"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ni.png"
+    },
+    "currencies": {
+      "NIO": {
+        "name": "Nicaraguan córdoba",
+        "symbol": "C$"
+      }
+    },
+    "cca3": "NIC"
+  },
+  {
+    "name": {
+      "common": "Niger"
+    },
+    "capital": [
+      "Niamey"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ne.png"
+    },
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "NER"
+  },
+  {
+    "name": {
+      "common": "Nigeria"
+    },
+    "capital": [
+      "Abuja"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ng.png"
+    },
+    "currencies": {
+      "NGN": {
+        "name": "Nigerian naira",
+        "symbol": "₦"
+      }
+    },
+    "cca3": "NGA"
+  },
+  {
+    "name": {
+      "common": "North Korea"
+    },
+    "capital": [
+      "Pyongyang"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/kp.png"
+    },
+    "currencies": {
+      "KPW": {
+        "name": "North Korean won",
+        "symbol": "₩"
+      }
+    },
+    "cca3": "PRK"
+  },
+  {
+    "name": {
+      "common": "North Macedonia"
+    },
+    "capital": [
+      "Skopje"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mk.png"
+    },
+    "currencies": {
+      "MKD": {
+        "name": "Macedonian denar",
+        "symbol": "ден"
+      }
+    },
+    "cca3": "MKD"
+  },
+  {
+    "name": {
+      "common": "Norway"
+    },
+    "capital": [
+      "Oslo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/no.png"
+    },
+    "currencies": {
+      "NOK": {
+        "name": "Norwegian krone",
+        "symbol": "kr"
+      }
+    },
+    "cca3": "NOR"
+  },
+  {
+    "name": {
+      "common": "Oman"
+    },
+    "capital": [
+      "Muscat"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/om.png"
+    },
+    "currencies": {
+      "OMR": {
+        "name": "Omani rial",
+        "symbol": "ر.ع."
+      }
+    },
+    "cca3": "OMN"
+  },
+  {
+    "name": {
+      "common": "Pakistan"
+    },
+    "capital": [
+      "Islamabad"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pk.png"
+    },
+    "currencies": {
+      "PKR": {
+        "name": "Pakistani rupee",
+        "symbol": "₨"
+      }
+    },
+    "cca3": "PAK"
+  },
+  {
+    "name": {
+      "common": "Palau"
+    },
+    "capital": [
+      "Ngerulmud"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pw.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "PLW"
+  },
+  {
+    "name": {
+      "common": "Palestine"
+    },
+    "capital": [
+      "Ramallah"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ps.png"
+    },
+    "currencies": {
+      "EGP": {
+        "name": "Egyptian pound",
+        "symbol": "E£"
+      }
+    },
+    "cca3": "PSE"
+  },
+  {
+    "name": {
+      "common": "Panama"
+    },
+    "capital": [
+      "Panama City"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pa.png"
+    },
+    "currencies": {
+      "PAB": {
+        "name": "Panamanian balboa",
+        "symbol": "B/."
+      }
+    },
+    "cca3": "PAN"
+  },
+  {
+    "name": {
+      "common": "Papua New Guinea"
+    },
+    "capital": [
+      "Port Moresby"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pg.png"
+    },
+    "currencies": {
+      "PGK": {
+        "name": "Papua New Guinean kina",
+        "symbol": "K"
+      }
+    },
+    "cca3": "PNG"
+  },
+  {
+    "name": {
+      "common": "Paraguay"
+    },
+    "capital": [
+      "Asunción"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/py.png"
+    },
+    "currencies": {
+      "PYG": {
+        "name": "Paraguayan guaraní",
+        "symbol": "₲"
+      }
+    },
+    "cca3": "PRY"
+  },
+  {
+    "name": {
+      "common": "Peru"
+    },
+    "capital": [
+      "Lima"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pe.png"
+    },
+    "currencies": {
+      "PEN": {
+        "name": "Peruvian sol",
+        "symbol": "S/."
+      }
+    },
+    "cca3": "PER"
+  },
+  {
+    "name": {
+      "common": "Philippines"
+    },
+    "capital": [
+      "Manila"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ph.png"
+    },
+    "currencies": {
+      "PHP": {
+        "name": "Philippine peso",
+        "symbol": "₱"
+      }
+    },
+    "cca3": "PHL"
+  },
+  {
+    "name": {
+      "common": "Poland"
+    },
+    "capital": [
+      "Warsaw"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pl.png"
+    },
+    "currencies": {
+      "PLN": {
+        "name": "Polish złoty",
+        "symbol": "zł"
+      }
+    },
+    "cca3": "POL"
+  },
+  {
+    "name": {
+      "common": "Portugal"
+    },
+    "capital": [
+      "Lisbon"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pt.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "PRT"
+  },
+  {
+    "name": {
+      "common": "Qatar"
+    },
+    "capital": [
+      "Doha"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/qa.png"
+    },
+    "currencies": {
+      "QAR": {
+        "name": "Qatari riyal",
+        "symbol": "ر.ق"
+      }
+    },
+    "cca3": "QAT"
+  },
+  {
+    "name": {
+      "common": "Romania"
+    },
+    "capital": [
+      "Bucharest"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ro.png"
+    },
+    "currencies": {
+      "RON": {
+        "name": "Romanian leu",
+        "symbol": "lei"
+      }
+    },
+    "cca3": "ROU"
+  },
+  {
+    "name": {
+      "common": "Russia"
+    },
+    "capital": [
+      "Moscow"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ru.png"
+    },
+    "currencies": {
+      "RUB": {
+        "name": "Russian ruble",
+        "symbol": "₽"
+      }
+    },
+    "cca3": "RUS"
+  },
+  {
+    "name": {
+      "common": "Rwanda"
+    },
+    "capital": [
+      "Kigali"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/rw.png"
+    },
+    "currencies": {
+      "RWF": {
+        "name": "Rwandan franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "RWA"
+  },
+  {
+    "name": {
+      "common": "Saint Kitts and Nevis"
+    },
+    "capital": [
+      "Basseterre"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/kn.png"
+    },
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "KNA"
+  },
+  {
+    "name": {
+      "common": "Saint Lucia"
+    },
+    "capital": [
+      "Castries"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/lc.png"
+    },
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "LCA"
+  },
+  {
+    "name": {
+      "common": "Saint Vincent and the Grenadines"
+    },
+    "capital": [
+      "Kingstown"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/vc.png"
+    },
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "VCT"
+  },
+  {
+    "name": {
+      "common": "Samoa"
+    },
+    "capital": [
+      "Apia"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ws.png"
+    },
+    "currencies": {
+      "WST": {
+        "name": "Samoan tālā",
+        "symbol": "T"
+      }
+    },
+    "cca3": "WSM"
+  },
+  {
+    "name": {
+      "common": "San Marino"
+    },
+    "capital": [
+      "San Marino"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sm.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "SMR"
+  },
+  {
+    "name": {
+      "common": "Sao Tome and Principe"
+    },
+    "capital": [
+      "São Tomé"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/st.png"
+    },
+    "currencies": {
+      "STN": {
+        "name": "São Tomé and Príncipe dobra",
+        "symbol": "Db"
+      }
+    },
+    "cca3": "STP"
+  },
+  {
+    "name": {
+      "common": "Saudi Arabia"
+    },
+    "capital": [
+      "Riyadh"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sa.png"
+    },
+    "currencies": {
+      "SAR": {
+        "name": "Saudi riyal",
+        "symbol": "ر.س"
+      }
+    },
+    "cca3": "SAU"
+  },
+  {
+    "name": {
+      "common": "Senegal"
+    },
+    "capital": [
+      "Dakar"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sn.png"
+    },
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "SEN"
+  },
+  {
+    "name": {
+      "common": "Serbia"
+    },
+    "capital": [
+      "Belgrade"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/rs.png"
+    },
+    "currencies": {
+      "RSD": {
+        "name": "Serbian dinar",
+        "symbol": "дин."
+      }
+    },
+    "cca3": "SRB"
+  },
+  {
+    "name": {
+      "common": "Seychelles"
+    },
+    "capital": [
+      "Victoria"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sc.png"
+    },
+    "currencies": {
+      "SCR": {
+        "name": "Seychellois rupee",
+        "symbol": "₨"
+      }
+    },
+    "cca3": "SYC"
+  },
+  {
+    "name": {
+      "common": "Sierra Leone"
+    },
+    "capital": [
+      "Freetown"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sl.png"
+    },
+    "currencies": {
+      "SLL": {
+        "name": "Sierra Leonean leone",
+        "symbol": "Le"
+      }
+    },
+    "cca3": "SLE"
+  },
+  {
+    "name": {
+      "common": "Singapore"
+    },
+    "capital": [
+      "Singapore"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sg.png"
+    },
+    "currencies": {
+      "SGD": {
+        "name": "Singapore dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "SGP"
+  },
+  {
+    "name": {
+      "common": "Slovakia"
+    },
+    "capital": [
+      "Bratislava"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sk.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "SVK"
+  },
+  {
+    "name": {
+      "common": "Slovenia"
+    },
+    "capital": [
+      "Ljubljana"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/si.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "SVN"
+  },
+  {
+    "name": {
+      "common": "Solomon Islands"
+    },
+    "capital": [
+      "Honiara"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sb.png"
+    },
+    "currencies": {
+      "SBD": {
+        "name": "Solomon Islands dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "SLB"
+  },
+  {
+    "name": {
+      "common": "Somalia"
+    },
+    "capital": [
+      "Mogadishu"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/so.png"
+    },
+    "currencies": {
+      "SOS": {
+        "name": "Somali shilling",
+        "symbol": "Sh"
+      }
+    },
+    "cca3": "SOM"
+  },
+  {
+    "name": {
+      "common": "South Korea"
+    },
+    "capital": [
+      "Seoul"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/kr.png"
+    },
+    "currencies": {
+      "KRW": {
+        "name": "South Korean won",
+        "symbol": "₩"
+      }
+    },
+    "cca3": "KOR"
+  },
+  {
+    "name": {
+      "common": "South Sudan"
+    },
+    "capital": [
+      "Juba"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ss.png"
+    },
+    "currencies": {
+      "SSP": {
+        "name": "South Sudanese pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "SSD"
+  },
+  {
+    "name": {
+      "common": "Spain"
+    },
+    "capital": [
+      "Madrid"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/es.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "ESP"
+  },
+  {
+    "name": {
+      "common": "Sri Lanka"
+    },
+    "capital": [
+      "Sri Jayawardenepura Kotte"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/lk.png"
+    },
+    "currencies": {
+      "LKR": {
+        "name": "Sri Lankan rupee",
+        "symbol": "Rs  "
+      }
+    },
+    "cca3": "LKA"
+  },
+  {
+    "name": {
+      "common": "Sudan"
+    },
+    "capital": [
+      "Khartoum"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sd.png"
+    },
+    "currencies": {
+      "SDG": {
+        "name": "Sudanese pound",
+        "symbol": "ج.س."
+      }
+    },
+    "cca3": "SDN"
+  },
+  {
+    "name": {
+      "common": "Suriname"
+    },
+    "capital": [
+      "Paramaribo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sr.png"
+    },
+    "currencies": {
+      "SRD": {
+        "name": "Surinamese dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "SUR"
+  },
+  {
+    "name": {
+      "common": "Sweden"
+    },
+    "capital": [
+      "Stockholm"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/se.png"
+    },
+    "currencies": {
+      "SEK": {
+        "name": "Swedish krona",
+        "symbol": "kr"
+      }
+    },
+    "cca3": "SWE"
+  },
+  {
+    "name": {
+      "common": "Switzerland"
+    },
+    "capital": [
+      "Bern"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ch.png"
+    },
+    "currencies": {
+      "CHF": {
+        "name": "Swiss franc",
+        "symbol": "Fr."
+      }
+    },
+    "cca3": "CHE"
+  },
+  {
+    "name": {
+      "common": "Syria"
+    },
+    "capital": [
+      "Damascus"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sy.png"
+    },
+    "currencies": {
+      "SYP": {
+        "name": "Syrian pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "SYR"
+  },
+  {
+    "name": {
+      "common": "Taiwan"
+    },
+    "capital": [
+      "Taipei"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tw.png"
+    },
+    "currencies": {
+      "TWD": {
+        "name": "New Taiwan dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "TWN"
+  },
+  {
+    "name": {
+      "common": "Tajikistan"
+    },
+    "capital": [
+      "Dushanbe"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tj.png"
+    },
+    "currencies": {
+      "TJS": {
+        "name": "Tajikistani somoni",
+        "symbol": "ЅМ"
+      }
+    },
+    "cca3": "TJK"
+  },
+  {
+    "name": {
+      "common": "Tanzania"
+    },
+    "capital": [
+      "Dodoma"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tz.png"
+    },
+    "currencies": {
+      "TZS": {
+        "name": "Tanzanian shilling",
+        "symbol": "Sh"
+      }
+    },
+    "cca3": "TZA"
+  },
+  {
+    "name": {
+      "common": "Thailand"
+    },
+    "capital": [
+      "Bangkok"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/th.png"
+    },
+    "currencies": {
+      "THB": {
+        "name": "Thai baht",
+        "symbol": "฿"
+      }
+    },
+    "cca3": "THA"
+  },
+  {
+    "name": {
+      "common": "Togo"
+    },
+    "capital": [
+      "Lomé"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tg.png"
+    },
+    "currencies": {
+      "XOF": {
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    },
+    "cca3": "TGO"
+  },
+  {
+    "name": {
+      "common": "Tonga"
+    },
+    "capital": [
+      "Nuku'alofa"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/to.png"
+    },
+    "currencies": {
+      "TOP": {
+        "name": "Tongan paʻanga",
+        "symbol": "T$"
+      }
+    },
+    "cca3": "TON"
+  },
+  {
+    "name": {
+      "common": "Trinidad and Tobago"
+    },
+    "capital": [
+      "Port of Spain"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tt.png"
+    },
+    "currencies": {
+      "TTD": {
+        "name": "Trinidad and Tobago dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "TTO"
+  },
+  {
+    "name": {
+      "common": "Tunisia"
+    },
+    "capital": [
+      "Tunis"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tn.png"
+    },
+    "currencies": {
+      "TND": {
+        "name": "Tunisian dinar",
+        "symbol": "د.ت"
+      }
+    },
+    "cca3": "TUN"
+  },
+  {
+    "name": {
+      "common": "Turkey"
+    },
+    "capital": [
+      "Ankara"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tr.png"
+    },
+    "currencies": {
+      "TRY": {
+        "name": "Turkish lira",
+        "symbol": "₺"
+      }
+    },
+    "cca3": "TUR"
+  },
+  {
+    "name": {
+      "common": "Turkmenistan"
+    },
+    "capital": [
+      "Ashgabat"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tm.png"
+    },
+    "currencies": {
+      "TMT": {
+        "name": "Turkmenistan manat",
+        "symbol": "m"
+      }
+    },
+    "cca3": "TKM"
+  },
+  {
+    "name": {
+      "common": "Tuvalu"
+    },
+    "capital": [
+      "Funafuti"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tv.png"
+    },
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "TUV"
+  },
+  {
+    "name": {
+      "common": "Uganda"
+    },
+    "capital": [
+      "Kampala"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ug.png"
+    },
+    "currencies": {
+      "UGX": {
+        "name": "Ugandan shilling",
+        "symbol": "Sh"
+      }
+    },
+    "cca3": "UGA"
+  },
+  {
+    "name": {
+      "common": "Ukraine"
+    },
+    "capital": [
+      "Kyiv"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ua.png"
+    },
+    "currencies": {
+      "UAH": {
+        "name": "Ukrainian hryvnia",
+        "symbol": "₴"
+      }
+    },
+    "cca3": "UKR"
+  },
+  {
+    "name": {
+      "common": "United Arab Emirates"
+    },
+    "capital": [
+      "Abu Dhabi"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ae.png"
+    },
+    "currencies": {
+      "AED": {
+        "name": "United Arab Emirates dirham",
+        "symbol": "د.إ"
+      }
+    },
+    "cca3": "ARE"
+  },
+  {
+    "name": {
+      "common": "United Kingdom"
+    },
+    "capital": [
+      "London"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gb.png"
+    },
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "GBR"
+  },
+  {
+    "name": {
+      "common": "Uruguay"
+    },
+    "capital": [
+      "Montevideo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/uy.png"
+    },
+    "currencies": {
+      "UYU": {
+        "name": "Uruguayan peso",
+        "symbol": "$"
+      }
+    },
+    "cca3": "URY"
+  },
+  {
+    "name": {
+      "common": "Uzbekistan"
+    },
+    "capital": [
+      "Tashkent"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/uz.png"
+    },
+    "currencies": {
+      "UZS": {
+        "name": "Uzbekistani soʻm",
+        "symbol": "so'm"
+      }
+    },
+    "cca3": "UZB"
+  },
+  {
+    "name": {
+      "common": "Vanuatu"
+    },
+    "capital": [
+      "Port Vila"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/vu.png"
+    },
+    "currencies": {
+      "VUV": {
+        "name": "Vanuatu vatu",
+        "symbol": "Vt"
+      }
+    },
+    "cca3": "VUT"
+  },
+  {
+    "name": {
+      "common": "Vatican City"
+    },
+    "capital": [
+      "Vatican City"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/va.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "VAT"
+  },
+  {
+    "name": {
+      "common": "Venezuela"
+    },
+    "capital": [
+      "Caracas"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ve.png"
+    },
+    "currencies": {
+      "VES": {
+        "name": "Venezuelan bolívar soberano",
+        "symbol": "Bs.S."
+      }
+    },
+    "cca3": "VEN"
+  },
+  {
+    "name": {
+      "common": "Vietnam"
+    },
+    "capital": [
+      "Hanoi"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/vn.png"
+    },
+    "currencies": {
+      "VND": {
+        "name": "Vietnamese đồng",
+        "symbol": "₫"
+      }
+    },
+    "cca3": "VNM"
+  },
+  {
+    "name": {
+      "common": "Yemen"
+    },
+    "capital": [
+      "Sana'a"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ye.png"
+    },
+    "currencies": {
+      "YER": {
+        "name": "Yemeni rial",
+        "symbol": "﷼"
+      }
+    },
+    "cca3": "YEM"
+  },
+  {
+    "name": {
+      "common": "Zambia"
+    },
+    "capital": [
+      "Lusaka"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/zm.png"
+    },
+    "currencies": {
+      "ZMW": {
+        "name": "Zambian kwacha",
+        "symbol": "ZK"
+      }
+    },
+    "cca3": "ZMB"
+  },
+  {
+    "name": {
+      "common": "Zimbabwe"
+    },
+    "capital": [
+      "Harare"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/zw.png"
+    },
+    "currencies": {
+      "ZWL": {
+        "name": "Zimbabwean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "ZWE"
+  },
+  {
+    "name": {
+      "common": "Åland Islands"
+    },
+    "capital": [
+      "Mariehamn"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ax.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "ALA"
+  },
+  {
+    "name": {
+      "common": "American Samoa"
+    },
+    "capital": [
+      "Pago Pago"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/as.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "ASM"
+  },
+  {
+    "name": {
+      "common": "Anguilla"
+    },
+    "capital": [
+      "The Valley"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ai.png"
+    },
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "AIA"
+  },
+  {
+    "name": {
+      "common": "Aruba"
+    },
+    "capital": [
+      "Oranjestad"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/aw.png"
+    },
+    "currencies": {
+      "AWG": {
+        "name": "Aruban florin",
+        "symbol": "ƒ"
+      }
+    },
+    "cca3": "ABW"
+  },
+  {
+    "name": {
+      "common": "Bermuda"
+    },
+    "capital": [
+      "Hamilton"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bm.png"
+    },
+    "currencies": {
+      "BMD": {
+        "name": "Bermudian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "BMU"
+  },
+  {
+    "name": {
+      "common": "Bonaire"
+    },
+    "capital": [
+      "Kralendijk"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bq.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "BES"
+  },
+  {
+    "name": {
+      "common": "British Virgin Islands"
+    },
+    "capital": [
+      "Road Town"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/vg.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "VGB"
+  },
+  {
+    "name": {
+      "common": "Cayman Islands"
+    },
+    "capital": [
+      "George Town"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ky.png"
+    },
+    "currencies": {
+      "KYD": {
+        "name": "Cayman Islands dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "CYM"
+  },
+  {
+    "name": {
+      "common": "Christmas Island"
+    },
+    "capital": [
+      "Flying Fish Cove"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cx.png"
+    },
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "CXR"
+  },
+  {
+    "name": {
+      "common": "Cocos (Keeling) Islands"
+    },
+    "capital": [
+      "West Island"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cc.png"
+    },
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "CCK"
+  },
+  {
+    "name": {
+      "common": "Cook Islands"
+    },
+    "capital": [
+      "Avarua"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ck.png"
+    },
+    "currencies": {
+      "CKD": {
+        "name": "Cook Islands dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "COK"
+  },
+  {
+    "name": {
+      "common": "Curaçao"
+    },
+    "capital": [
+      "Willemstad"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cw.png"
+    },
+    "currencies": {
+      "ANG": {
+        "name": "Netherlands Antillean guilder",
+        "symbol": "ƒ"
+      }
+    },
+    "cca3": "CUW"
+  },
+  {
+    "name": {
+      "common": "Falkland Islands"
+    },
+    "capital": [
+      "Stanley"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/fk.png"
+    },
+    "currencies": {
+      "FKP": {
+        "name": "Falkland Islands pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "FLK"
+  },
+  {
+    "name": {
+      "common": "Faroe Islands"
+    },
+    "capital": [
+      "Tórshavn"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/fo.png"
+    },
+    "currencies": {
+      "DKK": {
+        "name": "Danish krone",
+        "symbol": "kr"
+      }
+    },
+    "cca3": "FRO"
+  },
+  {
+    "name": {
+      "common": "French Guiana"
+    },
+    "capital": [
+      "Cayenne"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gf.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "GUF"
+  },
+  {
+    "name": {
+      "common": "French Polynesia"
+    },
+    "capital": [
+      "Papeetē"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pf.png"
+    },
+    "currencies": {
+      "XPF": {
+        "name": "CFP franc",
+        "symbol": "₣"
+      }
+    },
+    "cca3": "PYF"
+  },
+  {
+    "name": {
+      "common": "Gibraltar"
+    },
+    "capital": [
+      "Gibraltar"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gi.png"
+    },
+    "currencies": {
+      "GIP": {
+        "name": "Gibraltar pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "GIB"
+  },
+  {
+    "name": {
+      "common": "Greenland"
+    },
+    "capital": [
+      "Nuuk"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gl.png"
+    },
+    "currencies": {
+      "DKK": {
+        "name": "Danish krone",
+        "symbol": "kr"
+      }
+    },
+    "cca3": "GRL"
+  },
+  {
+    "name": {
+      "common": "Guadeloupe"
+    },
+    "capital": [
+      "Basse-Terre"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gp.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "GLP"
+  },
+  {
+    "name": {
+      "common": "Guam"
+    },
+    "capital": [
+      "Hagåtña"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gu.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "GUM"
+  },
+  {
+    "name": {
+      "common": "Guernsey"
+    },
+    "capital": [
+      "St. Peter Port"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gg.png"
+    },
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "GGY"
+  },
+  {
+    "name": {
+      "common": "Hong Kong"
+    },
+    "capital": [
+      "City of Victoria"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/hk.png"
+    },
+    "currencies": {
+      "HKD": {
+        "name": "Hong Kong dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "HKG"
+  },
+  {
+    "name": {
+      "common": "Isle of Man"
+    },
+    "capital": [
+      "Douglas"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/im.png"
+    },
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "IMN"
+  },
+  {
+    "name": {
+      "common": "Jersey"
+    },
+    "capital": [
+      "Saint Helier"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/je.png"
+    },
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "JEY"
+  },
+  {
+    "name": {
+      "common": "Macau"
+    },
+    "capital": [
+      "Macao"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mo.png"
+    },
+    "currencies": {
+      "MOP": {
+        "name": "Macanese pataca",
+        "symbol": "P"
+      }
+    },
+    "cca3": "MAC"
+  },
+  {
+    "name": {
+      "common": "Martinique"
+    },
+    "capital": [
+      "Fort-de-France"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mq.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "MTQ"
+  },
+  {
+    "name": {
+      "common": "Mayotte"
+    },
+    "capital": [
+      "Mamoudzou"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/yt.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "MYT"
+  },
+  {
+    "name": {
+      "common": "Montserrat"
+    },
+    "capital": [
+      "Plymouth"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ms.png"
+    },
+    "currencies": {
+      "XCD": {
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "MSR"
+  },
+  {
+    "name": {
+      "common": "New Caledonia"
+    },
+    "capital": [
+      "Nouméa"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/nc.png"
+    },
+    "currencies": {
+      "XPF": {
+        "name": "CFP franc",
+        "symbol": "₣"
+      }
+    },
+    "cca3": "NCL"
+  },
+  {
+    "name": {
+      "common": "Niue"
+    },
+    "capital": [
+      "Alofi"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/nu.png"
+    },
+    "currencies": {
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "NIU"
+  },
+  {
+    "name": {
+      "common": "Norfolk Island"
+    },
+    "capital": [
+      "Kingston"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/nf.png"
+    },
+    "currencies": {
+      "AUD": {
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "NFK"
+  },
+  {
+    "name": {
+      "common": "Northern Mariana Islands"
+    },
+    "capital": [
+      "Saipan"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mp.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "MNP"
+  },
+  {
+    "name": {
+      "common": "Pitcairn Islands"
+    },
+    "capital": [
+      "Adamstown"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pn.png"
+    },
+    "currencies": {
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "PCN"
+  },
+  {
+    "name": {
+      "common": "Puerto Rico"
+    },
+    "capital": [
+      "San Juan"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pr.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "PRI"
+  },
+  {
+    "name": {
+      "common": "Réunion"
+    },
+    "capital": [
+      "Saint-Denis"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/re.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "REU"
+  },
+  {
+    "name": {
+      "common": "Saint Barthélemy"
+    },
+    "capital": [
+      "Gustavia"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/bl.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "BLM"
+  },
+  {
+    "name": {
+      "common": "Saint Helena"
+    },
+    "capital": [
+      "Jamestown"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sh.png"
+    },
+    "currencies": {
+      "SHP": {
+        "name": "Saint Helena pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "SHN"
+  },
+  {
+    "name": {
+      "common": "Saint Martin"
+    },
+    "capital": [
+      "Marigot"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mf.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "MAF"
+  },
+  {
+    "name": {
+      "common": "Saint Pierre and Miquelon"
+    },
+    "capital": [
+      "Saint-Pierre"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pm.png"
+    },
+    "currencies": {
+      "EUR": {
+        "name": "Euro",
+        "symbol": "€"
+      }
+    },
+    "cca3": "SPM"
+  },
+  {
+    "name": {
+      "common": "Sint Maarten"
+    },
+    "capital": [
+      "Philipsburg"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sx.png"
+    },
+    "currencies": {
+      "ANG": {
+        "name": "Netherlands Antillean guilder",
+        "symbol": "ƒ"
+      }
+    },
+    "cca3": "SXM"
+  },
+  {
+    "name": {
+      "common": "South Georgia"
+    },
+    "capital": [
+      "King Edward Point"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gs.png"
+    },
+    "currencies": {
+      "GBP": {
+        "name": "British pound",
+        "symbol": "£"
+      }
+    },
+    "cca3": "SGS"
+  },
+  {
+    "name": {
+      "common": "Svalbard and Jan Mayen"
+    },
+    "capital": [
+      "Longyearbyen"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/sj.png"
+    },
+    "currencies": {
+      "NOK": {
+        "name": "Norwegian krone",
+        "symbol": "kr"
+      }
+    },
+    "cca3": "SJM"
+  },
+  {
+    "name": {
+      "common": "Tokelau"
+    },
+    "capital": [
+      "Fakaofo"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tk.png"
+    },
+    "currencies": {
+      "NZD": {
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "TKL"
+  },
+  {
+    "name": {
+      "common": "Turks and Caicos Islands"
+    },
+    "capital": [
+      "Cockburn Town"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/tc.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "TCA"
+  },
+  {
+    "name": {
+      "common": "U.S. Virgin Islands"
+    },
+    "capital": [
+      "Charlotte Amalie"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/vi.png"
+    },
+    "currencies": {
+      "USD": {
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    },
+    "cca3": "VIR"
+  },
+  {
+    "name": {
+      "common": "Wallis and Futuna"
+    },
+    "capital": [
+      "Mata-Utu"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/wf.png"
+    },
+    "currencies": {
+      "XPF": {
+        "name": "CFP franc",
+        "symbol": "₣"
+      }
+    },
+    "cca3": "WLF"
+  },
+  {
+    "name": {
+      "common": "Western Sahara"
+    },
+    "capital": [
+      "El Aaiún"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/eh.png"
+    },
+    "currencies": {
+      "DZD": {
+        "name": "Algerian dinar",
+        "symbol": "د.ج"
+      }
+    },
+    "cca3": "ESH"
+  }
+]
